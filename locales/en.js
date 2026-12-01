@@ -15,6 +15,7 @@ window.SuboyEnglish = {
     "codex-taskbar": "Codex Tray Usage quota remaining usage monitor weekly five-hour floating pill 额度 用量 托盘",
     "project-dock": "project window groups organize switch drag workspace 窗口 项目 分组",
     "quick-dock": "launcher mouse cursor middle click shortcut installed apps scan 启动器 鼠标 中键",
+    "select-trans": "SelectTrans translation translator translate selection selected text hotkey keyboard shortcut tray clipboard MyMemory Baidu API bilingual source target languages themes Windows 翻译 划词 取词 选中 文字 剪贴板 热键 快捷键 托盘 原文 译文 对照 多语言 主题",
     "desk-note": "notes sticky note text automatic save light dark theme memo 便签 笔记 自动保存",
     "lag-lens": "performance lag slowdown freeze detective CPU disk memory monitor history diagnostics 卡顿 性能 托盘",
     "dev-clean": "DevClean C drive cleanup cache disk space developer npm gradle docker 清理 缓存 C盘",
@@ -75,6 +76,16 @@ window.SuboyEnglish = {
       ],
       "requirements": "A Windows desktop tool. See the project README for download and build instructions. The smaller build requires the .NET 10 Desktop Runtime; self-contained builds include it. The app interface is currently in Chinese.",
       "caption": "Quick-launch interface preview supplied by the project."
+    },
+    "select-trans": {
+      "features": [
+        "Select text in a browser, Word, Notepad or another Windows application, then press Ctrl + Alt + T by default. The hotkey can be changed in Settings.",
+        "The floating card does not steal focus. Source and translation appear side by side at equal height with synchronized scrolling; press Esc, click outside, or translate again to close it.",
+        "Source language is detected automatically and the target language is selectable. Choose from Dark, Light, Warm Paper, or Mist Blue popup themes. The tray supports Translate Clipboard, pausing the hotkey and starting with Windows.",
+        "Leave the endpoint empty to use MyMemory without a key, or configure your own translation service. Services that need an App ID, such as Baidu Translate, are also supported."
+      ],
+      "requirements": "Windows 10 / 11. There is no packaged Release yet; follow the project README to build with the .NET 10 SDK and run dist\\SelectTrans.exe. The roughly 300 KB non-self-contained single file requires the .NET 10 Desktop Runtime, or you can publish a self-contained build. MyMemory's free quota is limited. Selected text is sent to the configured endpoint only when you trigger a translation; the app has no telemetry or cloud sync. API keys are stored in plain text in %APPDATA%\\SelectTrans\\settings.json. Capturing a selection briefly uses the system clipboard; some games, terminals, remote desktops and elevated windows may not work, and the unsigned executable may trigger SmartScreen on first launch. The app interface is currently in Simplified Chinese.",
+      "caption": "Demo image from the project README, using fictional sample text and an empty configuration with no real accounts, endpoints or API keys."
     },
     "desk-note": {
       "features": [

@@ -10,6 +10,7 @@
 | `codex-taskbar.webp` | `codex-taskbar/docs/panel.png` | 额度面板示例 |
 | `project-dock.webp` | `project-dock/docs/images/panel.png` | 项目名和标题为演示内容 |
 | `quick-dock.webp` | `quick-dock/docs/images/launcher.png` | 启动器界面预览 |
+| `select-trans.webp` | `SelectTrans/docs/popup.png` | 使用虚构示例文本和空配置的翻译弹窗，不包含真实账号、接口地址或 API Key |
 | `desk-note.webp` | `desk-note/docs/images/themes.png` | 按实际布局绘制的示意图，非实机截图 |
 | `eye-guard.webp` | `eye-guard/docs/main.png` | 实际主面板截图，展示休息倒计时与今日统计 |
 | `lag-lens.webp` | `lag-lens/docs/images/demo-panel-freeze.png` | 使用模拟负载和示例软件信息 |

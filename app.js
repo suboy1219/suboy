@@ -72,6 +72,11 @@
       requirements: "Windows 桌面工具。获取方式与构建步骤见项目 README；精简版需要 .NET 10 Desktop Runtime，自包含版本自带运行时。",
       caption: "项目提供的快速启动器界面预览。"
     },
+    "select-trans": {
+      features: ["在浏览器、Word、记事本等任意 Windows 应用中选中文字，按默认的 Ctrl + Alt + T 即可翻译；热键可在设置中更换。", "悬浮卡片不抢焦点，原文与译文左右并排、等高并同步滚动；按 Esc、点击窗外或再次翻译时关闭。", "自动识别源语言，目标语言可选，内置深色、浅色、暖纸、雾蓝四套弹窗主题；托盘支持翻译剪贴板、暂停热键和开机自启。", "接口地址留空时使用无需 Key 的 MyMemory 免费接口，也可配置自己的翻译接口；百度等需要 APP ID 的服务同样支持。"],
+      requirements: "Windows 10 / 11。仓库当前未提供现成 Release，请按 README 使用 .NET 10 SDK 构建并运行 dist\\SelectTrans.exe；非自包含的约 300 KB 单文件需要 .NET 10 Desktop Runtime，也可发布自包含版本。默认 MyMemory 免费额度有限。只有触发翻译时才会把选中文字发送到所配置的接口，程序不含遥测或云同步。API Key 以明文保存在本机 %APPDATA%\\SelectTrans\\settings.json；取词会短暂使用系统剪贴板，部分游戏、终端、远程桌面和提权窗口可能取不到，未签名版本首次运行可能触发 SmartScreen。应用界面目前为简体中文。",
+      caption: "项目 README 中的演示图，使用虚构示例文本和空配置，不包含真实账号、接口地址或 API Key。"
+    },
     "desk-note": {
       features: ["Alt + F3 随时呼出或收起，快捷键可更换；呼出时聚焦，切回其他软件后取消置顶。", "停止输入约 0.6 秒自动保存，失焦和退出时也会保存；Ctrl + S 可立即保存。", "支持亮暗主题、可拉伸窗口和多行纯文本，每个非空行作为独立条目显示不同底色。"],
       requirements: "Windows 10 / 11 x64。Releases 提供含运行时的完整包，以及依赖 .NET 10 Desktop Runtime 的精简包。内容保存在本机 note.txt 中，可自行备份。",
