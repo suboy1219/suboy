@@ -26,13 +26,13 @@ python scripts/build_locales.py
 
 | 工具 | 用途 | 平台 |
 | --- | --- | --- |
+| [SelectTrans 划词译](https://github.com/suboy1219/SelectTrans) | 选中文字后，在光标旁即时翻译 | Windows |
 | [CmdDock](https://github.com/suboy1219/cmd-dock) | 多标签、任意分屏的原生终端 | Windows |
 | [Droid Studio Lite](https://github.com/suboy1219/droid-studio-lite) | Logcat、设备文件管理与多标签文本编辑 | Windows |
 | [Codex 聊天记录](https://github.com/suboy1219/codex-chat-history) | 浏览、搜索和导出本机会话，一键继续对话 | VS Code 扩展 |
 | [Codex 托盘用量](https://github.com/suboy1219/codex-taskbar) | 查看 5 小时与每周剩余额度 | Windows |
 | [ProjectDock](https://github.com/suboy1219/project-dock) | 按项目整理和切换窗口 | Windows |
 | [QuickDock](https://github.com/suboy1219/quick-dock) | 鼠标旁的快速启动器 | Windows |
-| [SelectTrans 划词译](https://github.com/suboy1219/SelectTrans) | 选中文字后，在光标旁即时翻译 | Windows |
 | [DeskNote](https://github.com/suboy1219/desk-note) | 快捷呼出、自动保存的桌面便签 | Windows |
 | [EyeGuard 护眼卫士](https://github.com/suboy1219/eye-guard) | 定时休息、远眺提醒与蓝光过滤 | Windows |
 | [LagLens](https://github.com/suboy1219/lag-lens) | 记录并回看卡顿发生时的资源占用 | Windows |
