@@ -84,3 +84,16 @@ html:lang(en) .collection-end p {max-width: 80%;text-align: center;}
 .support-address-label{font-size:14px;color:var(--muted)}
 .support-address{min-width:0;font:14px/1.7 Consolas,monospace;overflow-wrap:anywhere;user-select:all}
 @media(max-width:600px){.support-section{padding-bottom:32px}.support-grid{gap:6px}.support-method{padding:10px 4px}.support-method figcaption{min-height:92px}.support-method h3{font-size:14px}.support-wallet{justify-content:flex-start}}
+
+/* Hero copy: keep the little-tool promise light, legible and a bit playful. */
+.hero h1 .green{isolation:isolate}
+.hero h1 .green::after{content:"";position:absolute;left:-1%;right:-1%;bottom:.1em;height:.18em;background:#d7e8cc;border-radius:999px;transform:rotate(-1.2deg);z-index:-1}
+.hero-description{color:#66715d}
+.hero-chips{list-style:none;display:flex;flex-wrap:wrap;gap:6px;padding:0;margin:18px 0 0}
+.hero-chips li{display:inline-flex;align-items:center;gap:6px;padding:4px 9px;border:1px solid #dce5d3;border-radius:999px;background:#fbfcf8;color:#5f7055;font-size:10px;letter-spacing:.35px;line-height:1.6;white-space:nowrap}
+.hero-chips li::before{content:"";width:4px;height:4px;border-radius:50%;background:#7fa16e;flex:none}
+.hero-actions{margin-top:24px}
+.hero-visual figcaption{bottom:auto;top:39px;z-index:3;color:#62735a}
+.visual-sticker div>span{letter-spacing:.2px}
+@media(max-width:600px){.hero-chips{gap:5px;margin-top:15px}.hero-chips li{font-size:9px;padding:3px 8px}.hero-actions{margin-top:21px}}
+@media(max-width:850px){html:lang(en) .eyebrow{font-size:10px;letter-spacing:.6px}}
