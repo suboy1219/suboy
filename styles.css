@@ -61,12 +61,15 @@ html:lang(en) .collection-end p {max-width: 80%;text-align: center;}
 .eye-visual{background:#e7f1ec}.eye-visual .preview-caption{color:#6d8879}.eye-visual img{top:48px;left:27%;width:46%;border-radius:9px;box-shadow:0 10px 26px #1e493629}.eye-icon{background:#e0f0e7;color:#397b5c}.eye-icon .icon{width:25px;height:25px}
 .droid-visual{background:#e6efeb}.droid-visual img{top:48px;left:6%;width:88%;border-radius:7px;box-shadow:0 10px 26px #1e493629}.droid-icon{background:#dff0e7;color:#287751;font-size:15px;font-weight:700}
 .history-visual{background:#e8edf2}.history-visual img{top:48px;left:6%;width:88%;border-radius:7px;box-shadow:0 10px 26px #24364a29}.history-icon{background:#e1e9f3;color:#426a91;font-size:25px}
+.luma-visual{background:#e9e7f4}.luma-visual .preview-caption{color:#777190}.luma-visual img{top:48px;left:6%;width:88%;border-radius:8px;box-shadow:0 10px 28px #302c4a26}.luma-icon{background:#e8e3fb;color:#6d54c4;font-size:29px}
 .translate-visual{background:#e5edf4}.translate-visual img{top:48px;left:6%;width:88%;border-radius:7px;box-shadow:0 10px 28px #22364b2b}.translate-icon{background:#dfeaf6;color:#3f77aa;font-size:15px;font-weight:700;letter-spacing:-1px}.theme-swatches{position:absolute;bottom:14px;left:18px;display:flex;align-items:center;gap:4px;padding:6px 8px;background:#fbfdffd9;border:1px solid #d9e4ed;border-radius:20px;box-shadow:0 3px 8px #24374a0f}.theme-swatches i{width:7px;height:7px;border-radius:50%;border:1px solid #00000018}.theme-swatches i:nth-child(1){background:#272b35}.theme-swatches i:nth-child(2){background:#f7f6f1}.theme-swatches i:nth-child(3){background:#f3ecd7}.theme-swatches i:nth-child(4){background:#20324a}
 
 @media(min-width:851px){
   .tool-grid:not(.is-filtered) .tool-card.wide{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1.45fr) minmax(300px,.75fr)}
   .tool-grid:not(.is-filtered) .tool-card.wide .card-visual{height:auto;min-height:340px;border-right:1px solid #e5e9e0;border-bottom:0}
   .tool-grid:not(.is-filtered) .tool-card.wide .card-content{padding:30px 32px 20px;min-width:0}
+  .tool-grid:not(.is-filtered) .tool-card.wide .luma-visual img{top:50%;left:50%;width:calc(100% - 72px);height:auto;max-width:860px;transform:translate(-50%,-50%)}
+  .tool-grid:not(.is-filtered) .tool-card.wide:hover .luma-visual img{transform:translate(-50%,calc(-50% - 4px))}
   .tool-grid:not(.is-filtered) .tool-card.wide .translate-visual img{top:50%;left:50%;width:calc(100% - 72px);height:auto;max-width:760px;transform:translate(-50%,-50%)}
   .tool-grid:not(.is-filtered) .tool-card.wide:hover .translate-visual img{transform:translate(-50%,calc(-50% - 4px))}
 }

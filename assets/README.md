@@ -4,6 +4,7 @@
 
 | 本站图片 | 原项目文件 | 说明 |
 | --- | --- | --- |
+| `luma-switch.webp` | `lumaswitch/docs/images/demo-light.png`、`demo-dark.png` | 将项目虚构演示页的亮色与暗色截图并排合成，不含真实账号、网址、支付或浏览数据 |
 | `cmd-dock.webp` | `cmd-dock/docs/images/hero-dark.png` | 独立演示环境截图 |
 | `droid-studio-lite.webp` | `droid-studio-lite/docs/screenshots/overview.png` | 应用内演示模式截图，设备与日志中的敏感信息已替换或隐藏 |
 | `codex-chat-history.webp` | `codex-chat-history/docs/images/overview-dark.png` | 使用内置虚构会话生成的历史侧栏与聊天面板，不包含真实聊天内容或路径 |

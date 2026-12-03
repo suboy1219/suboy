@@ -9,6 +9,7 @@ window.SuboyEnglish = {
     "detailLabel": "Read more about {name}"
   },
   "search": {
+    "luma-switch": "LumaSwitch light dark theme dark mode eye comfort browser extension Chrome Manifest V3 invert smart inversion region compensation media images video Canvas iframe per-site site override keyboard shortcut Alt Shift D system theme sync 网页 明暗 暗色 亮色 深色 夜间 主题 护眼 扩展 浏览器 反色 反转 图片 视频 保色 网站 独立设置 快捷键 系统 同步",
     "codex-chat-history": "Codex Chat History VS Code extension VSIX local sessions rollout JSONL reasoning tool calls full-text search Markdown export resume unarchive 聊天 历史 会话 记录 搜索 导出 归档 恢复 继续对话",
     "cmd-dock": "terminal native tabs split panes command prompt shell search history bookmarks CJK 中文 终端 分屏",
     "droid-studio-lite": "Droid Studio Lite Android adb Logcat logs debugging Device Explorer files text editor CodeMirror tabs 安卓 调试 日志 设备 文件 编辑器 设备文件 文件管理 文本编辑 多标签",
@@ -23,6 +24,16 @@ window.SuboyEnglish = {
     "screen-ruler": "Screen Ruler Android phone mobile measure millimeter inch calibration offline 直尺 测量 毫米"
   },
   "details": {
+    "luma-switch": {
+      "features": [
+        "Four modes: Auto, Light, Dark and Off. Auto follows the system theme, and Alt + Shift + D quickly switches the current site.",
+        "Samples viewport colors to detect the page's native polarity and inverts only when needed. Smart region compensation counter-inverts large native dark sidebars, headers and blocks.",
+        "The page is inverted once, so embedded forms and payment frames no longer end up dark-on-dark. Images, video and Canvas keep their original colors.",
+        "Save an override for a single site. Settings live in chrome.storage.sync, and the extension contains no analytics, ads or telemetry."
+      ],
+      "requirements": "Chrome 111 or later (Manifest V3). The project is not yet on the Chrome Web Store; follow the README to open chrome://extensions, enable Developer mode and load the unpacked extension. Protected pages such as chrome:// pages, the Chrome Web Store and the built-in PDF viewer cannot be modified. Pages built on WebGL, complex compositing or highly uneven backgrounds may need a manual mode. The extension interface is currently in Simplified Chinese.",
+      "caption": "Light and dark demo images from the project README, shown side by side. The demo page is fictional and contains no real accounts, URLs, payment or browsing data."
+    },
     "codex-chat-history": {
       "features": [
         "Browse local Codex sessions grouped by day. Chat bubbles show messages, reasoning summaries, tool calls and recorded user images; reasoning and tool calls start collapsed.",

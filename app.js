@@ -42,6 +42,11 @@
 
   // Content is based on the projects' README files. Image sources are noted in each detail.
   const details = english ? translations.details : {
+    "luma-switch": {
+      features: ["自动、亮色、暗色、原色四种模式；自动模式跟随系统，按 Alt + Shift + D 可快速切换当前网站。", "按视口颜色判断网页原生明暗，只在该反色时应用反转；智能区域补偿会单独还原原生深色侧栏、页头和大色块。", "整页只反色一次，内嵌表单和支付框不会叠出黑底黑字；图片、视频和 Canvas 保持原色。", "可为单个网站保存独立设置，配置存放在 chrome.storage.sync；不含分析、广告或遥测代码。"],
+      requirements: "Chrome 111 及以上（Manifest V3）。项目尚未上架 Chrome 应用商店，请按 README 打开 chrome://extensions，启用开发者模式后加载已解压的扩展程序。受保护的 chrome:// 页面、Chrome 应用商店和内置 PDF 查看器无法修改；依赖 WebGL、复杂合成层或背景极不均匀的页面，可能需要手动选择外观。扩展界面目前为简体中文。",
+      caption: "项目 README 中的亮色与暗色演示图，左右并排。演示页为虚构内容，不包含真实账号、网址、支付或浏览数据。"
+    },
     "cmd-dock": {
       features: ["每个标签和分屏拥有独立的 shell 进程，可混用 cmd、Windows PowerShell 和已安装的 PowerShell 7。", "左右、上下嵌套分屏，支持拖拽调整；Ctrl + F 实时搜索，Ctrl + H 查看命令历史。", "目录书签、输出留档、亮暗主题与可配置字体，把常用操作留在同一个窗口。"],
       requirements: "Windows 10 1809 及以上，x64。Releases 提供自带运行时版本，以及需要 .NET 10 Desktop Runtime 的精简版本。",
