@@ -1,6 +1,6 @@
 # Suboy · 独立工具箱
 
-为最近开发的 13 个工具制作的中英文个人作品集。原生 HTML、CSS 和 JavaScript，无需安装依赖或配置后端，可直接部署到 GitHub Pages。
+为最近开发的 14 个工具制作的中英文个人作品集。原生 HTML、CSS 和 JavaScript，无需安装依赖或配置后端，可直接部署到 GitHub Pages。
 
 在线访问：[Suboy 工具箱](https://suboy1219.github.io/suboy/)。
 
@@ -26,6 +26,7 @@ python scripts/build_locales.py
 
 | 工具 | 用途 | 平台 |
 | --- | --- | --- |
+| [Market Monitor 市场监控](https://github.com/suboy1219/market-monitor) | 市场指标、美港股自选、历史与本机价格提醒（按平台提供） | Android / Windows / VS Code；另有源码预览 |
 | [LumaSwitch](https://github.com/suboy1219/lumaswitch) | 一键切换网页明暗，保留深色区域与媒体原色 | Chrome 扩展 |
 | [SelectTrans 划词译](https://github.com/suboy1219/SelectTrans) | 选中文字后，在光标旁即时翻译 | Windows |
 | [CmdDock](https://github.com/suboy1219/cmd-dock) | 多标签、任意分屏的原生终端 | Windows |
@@ -78,7 +79,7 @@ python -m http.server 8000 --bind 127.0.0.1
 
 ## 提交到 Google 搜索
 
-主页已有描述性标题、页面描述和规范网址（canonical）；13 个工具的介绍直接写在 HTML 中，关闭 JavaScript 也能读取。`sitemap.xml` 包含中英文首页。页面内的 `#tools` 等锚点、详情弹窗以及外部项目仓库不是独立的本站网页，不重复写入站点地图。
+主页已有描述性标题、页面描述和规范网址（canonical）；14 个工具的介绍直接写在 HTML 中，关闭 JavaScript 也能读取。`sitemap.xml` 包含中英文首页。页面内的 `#tools` 等锚点、详情弹窗以及外部项目仓库不是独立的本站网页，不重复写入站点地图。
 
 1. 登录 [Google Search Console](https://search.google.com/search-console/welcome)，选择 **网址前缀**，输入 `https://suboy1219.github.io/suboy/`。
 2. 在验证方式中选择 **HTML 标记**，将 Google 提供的完整 `<meta name="google-site-verification" ...>` 放进 `index.html` 的 `<head>` 中。提交、推送并等待部署后，再返回 Search Console 点击 **验证**。成功后保留该标记，不要删除。
@@ -93,7 +94,7 @@ python -m http.server 8000 --bind 127.0.0.1
 
 ## 修改内容
 
-- `index.html`：主页、13 个工具的介绍、标签、平台、图片和获取链接。
+- `index.html`：主页、14 个工具的介绍、标签、平台、图片和获取链接。
 - `styles.css`：配色、布局和响应式样式。
 - `app.js`：分类与搜索、详情文案和弹窗交互。
 - `locales/en.json`：英文文案、详情与两种语言通用的搜索关键词。
@@ -107,3 +108,5 @@ python -m http.server 8000 --bind 127.0.0.1
 部分项目的获取入口指向 README，由项目说明提供运行或构建方式；不假定所有项目都有 Release。LumaSwitch 尚未上架 Chrome 应用商店，入口指向项目 README，需要 Chrome 111 及以上，在 `chrome://extensions` 开启开发者模式后加载已解压的扩展程序；扩展界面目前为简体中文。Droid Studio Lite 的入口指向项目说明，目前在 Windows 10 / 11 上验证与打包，使用前需准备可用的 adb，并开启设备 USB 调试、授权本机。SelectTrans 尚未提供现成 Release，入口同样指向 README，需使用 .NET 10 SDK 构建，非自包含版本依赖 .NET 10 Desktop Runtime。屏幕直尺入口指向当前 README 中明确列出的 APK 文件。更新版本后可同步修改入口。
 
 Codex 聊天记录的入口指向项目 README，提供 VSIX 安装与构建说明。扩展读取本机 Codex 会话，支持跨会话搜索、Markdown 导出和继续对话；所有解析在本地完成，主动还原已归档会话时会调用 `codex unarchive` 修改归档状态。本站展示图使用项目内置的虚构会话。
+
+Market Monitor 的获取入口指向按平台列出版本的项目 README：Android、Windows 和 VS Code 提供可安装客户端；HarmonyOS NEXT、微信小程序和浏览器为源码预览。网站展示的指数与个股截图使用项目明确标注的演示数据。

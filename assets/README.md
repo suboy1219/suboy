@@ -19,3 +19,5 @@
 | `screen-ruler.webp` | `screen-ruler/docs/screenshots/main-horizontal.png` | Robolectric 渲染的真实布局 |
 
 原项目均位于 <https://github.com/suboy1219>。`favicon.svg` 为本网站的四格图标。
+
+`market-monitor.webp`：来自 `market-monitor/video/work/indices.png` 与 `stocks.png`，由项目 `scripts/video/capture.cjs` 在隔离的本地浏览器演示模式生成。左右并排展示指数与美港股自选，原图保留演示数据标识；不代表实时行情。

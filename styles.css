@@ -109,3 +109,7 @@ html:lang(en) .collection-end p {max-width: 80%;text-align: center;}
 .visual-sticker div>span{letter-spacing:.2px}
 @media(max-width:600px){.hero-chips{gap:5px;margin-top:15px}.hero-chips li{font-size:9px;padding:3px 8px}.hero-actions{margin-top:21px}}
 @media(max-width:850px){html:lang(en) .eyebrow{font-size:10px;letter-spacing:.6px}}
+
+/* Market Monitor uses the project's explicitly labelled demo views. */
+.market-visual{background:#e5efed}.market-visual .preview-caption{color:#607f78}.market-visual img{top:48px;left:6%;width:88%;border-radius:8px;box-shadow:0 10px 28px #183d3926}.market-icon{background:#dcefe9;color:#357f71;font-size:26px}.filters{flex-wrap:wrap}
+@media(min-width:851px){.tool-grid:not(.is-filtered) .tool-card.wide .market-visual img{top:50%;left:50%;width:calc(100% - 72px);height:auto;max-height:300px;object-fit:contain;transform:translate(-50%,-50%)}.tool-grid:not(.is-filtered) .tool-card.wide:hover .market-visual img{transform:translate(-50%,calc(-50% - 4px))}}

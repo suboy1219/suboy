@@ -21,7 +21,8 @@ window.SuboyEnglish = {
     "lag-lens": "performance lag slowdown freeze detective CPU disk memory monitor history diagnostics 卡顿 性能 托盘",
     "dev-clean": "DevClean C drive cleanup cache disk space developer npm gradle docker 清理 缓存 C盘",
     "eye-guard": "EyeGuard eye care break rest reminder screen time blue light filter gamma 20-20-20 tray 护眼 卫士 休息 提醒 蓝光 远眺 用眼",
-    "screen-ruler": "Screen Ruler Android phone mobile measure millimeter inch calibration offline 直尺 测量 毫米"
+    "screen-ruler": "Screen Ruler Android phone mobile measure millimeter inch calibration offline 直尺 测量 毫米",
+    "market-monitor": "Market Monitor 市场监控 行情 股票 指数 美股 港股 自选 历史 提醒 跨平台 stock quotes watchlist finance Windows Android VS Code HarmonyOS WeChat"
   },
   "details": {
     "luma-switch": {
@@ -142,6 +143,16 @@ window.SuboyEnglish = {
       ],
       "requirements": "Android 7.0 (API 24) or later. Download and install the APK. Check the scale against a card or coin first: reported DPI and display scaling affect accuracy. 0.1 mm is an adjustment step, not a guarantee of accuracy. The current APK uses the project's debug signature. The app interface is currently in Chinese.",
       "caption": "Actual Android layouts rendered with Robolectric for the project documentation."
+    },
+    "market-monitor": {
+      "features": [
+        "Manage indices separately from US and Hong Kong stock watchlists, with sorting, aliases and local caching. Each client keeps its own configuration.",
+        "Refresh manually or automatically, with quote sources, original timestamps and stale status. Failed or older responses preserve the existing quote and source time.",
+        "Android, VS Code and the browser preview offer history charts and daily records. Android and VS Code support local target-price alerts.",
+        "Windows offers always-on-top, a system tray, edge docking and light/dark themes. Android also provides a resizable home-screen widget."
+      ],
+      "requirements": "Signed ARM64 APK for Android 7.0+; unsigned portable x64 EXE for Windows; Marketplace extension hkle.market-monitor-vscode for desktop VS Code 1.95+. The download guide lists releases by platform. HarmonyOS NEXT, WeChat Mini Program and browser editions are source previews requiring development tools and local configuration; there is no public online quote site. Features vary by platform and settings do not sync across devices. App interfaces are currently mainly Chinese. Public quotes depend on networks, upstream providers and trading hours; quotes and alerts are for information only.",
+      "caption": "Actual browser-demo views from the project's video assets, showing indices and stocks side by side. Values are explicitly simulated, not live quotes."
     }
   }
 };

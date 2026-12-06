@@ -42,6 +42,16 @@
 
   // Content is based on the projects' README files. Image sources are noted in each detail.
   const details = english ? translations.details : {
+    "market-monitor": {
+      "features": [
+        "指数与个股分开管理，支持美股 / 港股自选、排序、别名与本地缓存；各端配置独立保存。",
+        "手动和定时刷新，显示报价来源、原始时间与偏旧状态；失败或旧响应保留原报价和源时间。",
+        "Android、VS Code 和浏览器预览提供历史曲线与逐日记录；Android 和 VS Code 支持本机目标价提醒。",
+        "Windows 提供置顶、系统托盘、贴边收起和明暗主题；Android 另有可调整大小的桌面组件。"
+      ],
+      "requirements": "Android 7.0+ 提供签名 ARM64 APK；Windows 提供未签名的 x64 便携 EXE；VS Code 1.95+ 可从扩展商店安装 hkle.market-monitor-vscode。下载入口按平台列出对应版本。HarmonyOS NEXT、微信小程序和浏览器目前为源码预览，需开发工具与本地配置，未提供公共在线行情站点。各端功能不同，暂不跨设备同步；界面目前主要为中文。公开行情受网络、上游和交易时段影响，报价与提醒仅供信息参考。",
+      "caption": "项目视频素材中的实际浏览器演示界面，左右展示指数与个股；明确使用演示数据，不代表实时行情。"
+    },
     "luma-switch": {
       features: ["自动、亮色、暗色、原色四种模式；自动模式跟随系统，按 Alt + Shift + D 可快速切换当前网站。", "按视口颜色判断网页原生明暗，只在该反色时应用反转；智能区域补偿会单独还原原生深色侧栏、页头和大色块。", "整页只反色一次，内嵌表单和支付框不会叠出黑底黑字；图片、视频和 Canvas 保持原色。", "可为单个网站保存独立设置，配置存放在 chrome.storage.sync；不含分析、广告或遥测代码。"],
       requirements: "Chrome 111 及以上（Manifest V3）。项目尚未上架 Chrome 应用商店，请按 README 打开 chrome://extensions，启用开发者模式后加载已解压的扩展程序。受保护的 chrome:// 页面、Chrome 应用商店和内置 PDF 查看器无法修改；依赖 WebGL、复杂合成层或背景极不均匀的页面，可能需要手动选择外观。扩展界面目前为简体中文。",
