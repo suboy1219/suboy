@@ -113,3 +113,7 @@ html:lang(en) .collection-end p {max-width: 80%;text-align: center;}
 /* Market Monitor uses the project's explicitly labelled demo views. */
 .market-visual{background:#e5efed}.market-visual .preview-caption{color:#607f78}.market-visual img{top:48px;left:6%;width:88%;border-radius:8px;box-shadow:0 10px 28px #183d3926}.market-icon{background:#dcefe9;color:#357f71;font-size:26px}.filters{flex-wrap:wrap}
 @media(min-width:851px){.tool-grid:not(.is-filtered) .tool-card.wide .market-visual img{top:50%;left:50%;width:calc(100% - 72px);height:auto;max-height:300px;object-fit:contain;transform:translate(-50%,-50%)}.tool-grid:not(.is-filtered) .tool-card.wide:hover .market-visual img{transform:translate(-50%,calc(-50% - 4px))}}
+
+/* SideCompare's wide dual-pane screenshot reads best in the full-width layout. */
+.side-visual{background:#e8eef5}.side-visual .preview-caption{color:#6c7d91}.side-visual img{top:48px;left:6%;width:88%;border-radius:8px;box-shadow:0 10px 28px #22344a26}.side-icon{background:#e2ebf5;color:#3f6d9e;font-size:23px;font-weight:600}
+@media(min-width:851px){.tool-grid:not(.is-filtered) .tool-card.wide .side-visual img{top:auto;bottom:16px;left:50%;width:calc(100% - 72px);height:auto;max-height:258px;object-fit:contain;transform:translateX(-50%)}.tool-grid:not(.is-filtered) .tool-card.wide:hover .side-visual img{transform:translate(-50%,-4px)}}

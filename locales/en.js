@@ -9,6 +9,7 @@ window.SuboyEnglish = {
     "detailLabel": "Read more about {name}"
   },
   "search": {
+    "side-compare": "SideCompare side compare diff directory folder file compare merge Beyond Compare Windows WPF .NET hex binary byte-by-byte line diff 目录 对比 比较 差异 文件 文件夹 双栏 逐字节 十六进制 代码 同步",
     "luma-switch": "LumaSwitch light dark theme dark mode eye comfort browser extension Chrome Manifest V3 invert smart inversion region compensation media images video Canvas iframe per-site site override keyboard shortcut Alt Shift D system theme sync 网页 明暗 暗色 亮色 深色 夜间 主题 护眼 扩展 浏览器 反色 反转 图片 视频 保色 网站 独立设置 快捷键 系统 同步",
     "codex-chat-history": "Codex Chat History VS Code extension VSIX local sessions rollout JSONL reasoning tool calls full-text search Markdown export resume unarchive 聊天 历史 会话 记录 搜索 导出 归档 恢复 继续对话",
     "cmd-dock": "terminal native tabs split panes command prompt shell search history bookmarks CJK 中文 终端 分屏",
@@ -25,6 +26,16 @@ window.SuboyEnglish = {
     "market-monitor": "Market Monitor 市场监控 行情 股票 指数 美股 港股 自选 历史 提醒 跨平台 stock quotes watchlist finance Windows Android VS Code HarmonyOS WeChat"
   },
   "details": {
+    "side-compare": {
+      "features": [
+        "Scan both directory trees recursively, pair items by name and align them row by row. Colors and hatching mark identical, changed, left-only and right-only items, and folders expand level by level.",
+        "Files of the same size are always compared byte by byte, never judged by timestamps. Switch between a throttled automatic mode and full speed; the status bar shows progress, difference counts and read failures.",
+        "Double-click a file present on both sides for a line-level diff. It jumps to the first difference, marks every difference on the scrollbars, highlights changes within lines, ignores whitespace or case, and supports F7 navigation plus Alt + Left/Right to copy a difference block.",
+        "Binary files open in a read-only hex view. Custom comparison types, filter rules and restored items, directory status colors, recent folders, window size and speed mode are all configurable or remembered."
+      ],
+      "requirements": "Windows 10 / 11 x64, built on .NET 10. The win-x64 release archive includes the runtime, so unzip it and run SideCompare.exe without installing .NET separately. You can also pass two folders or two files on the command line. Everything runs locally with no network access, accounts or telemetry; settings are stored in %APPDATA%\\SideCompare\\settings.json. Directory scans are read-only by default; files are written to the other side only after you click a copy arrow in the file comparison window and confirm. Single-file comparison is capped at 256 MB, and symlinks or directory junctions are not followed recursively. The app interface is currently in Simplified Chinese.",
+      "caption": "Actual screenshot from the project README, cropped below the file list; rows are aligned by name, and all paths and files are demo data."
+    },
     "luma-switch": {
       "features": [
         "Four modes: Auto, Light, Dark and Off. Auto follows the system theme, and Alt + Shift + D quickly switches the current site.",

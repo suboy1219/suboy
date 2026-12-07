@@ -19,9 +19,9 @@
     "USDT / USDC · X Layer 收款地址": "USDT / USDC · X Layer address",
     "查看 USDC 收款码原图": "View the full-size USDC payment code",
     "USDC 赞助收款码，仅限 X Layer 网络": "USDC donation code, X Layer network only",
-    "Suboy 的小工具箱：CmdDock、Droid Studio Lite、Codex 聊天记录、Codex 托盘用量、DeskNote、DevClean、EyeGuard 护眼卫士、LagLens、LumaSwitch、ProjectDock、QuickDock、SelectTrans 划词译、Market Monitor 市场监控和屏幕直尺。14 件实用小工具，专治日常小麻烦，大多打开就能用。": "Suboy's little toolbox: CmdDock, Droid Studio Lite, Codex Chat History, Codex Tray Usage, DeskNote, DevClean, EyeGuard, LagLens, LumaSwitch, ProjectDock, QuickDock, SelectTrans, Market Monitor and Screen Ruler. Fourteen practical little tools for everyday annoyances—most just work out of the box.",
+    "Suboy 的小工具箱：CmdDock、Droid Studio Lite、Codex 聊天记录、Codex 托盘用量、DeskNote、DevClean、EyeGuard 护眼卫士、LagLens、LumaSwitch、ProjectDock、QuickDock、SelectTrans 划词译、SideCompare 目录对比、Market Monitor 市场监控和屏幕直尺。15 件实用小工具，专治日常小麻烦，大多打开就能用。": "Suboy's little toolbox: CmdDock, Droid Studio Lite, Codex Chat History, Codex Tray Usage, DeskNote, DevClean, EyeGuard, LagLens, LumaSwitch, ProjectDock, QuickDock, SelectTrans, SideCompare, Market Monitor and Screen Ruler. Fifteen practical little tools for everyday annoyances—most just work out of the box.",
     "Suboy · 小工具，专治小麻烦": "Suboy · Small tools for small stuff",
-    "14 件实用小工具，每件解决一个具体问题。不搞全家桶，不写天书，大多打开就能用。": "Fourteen practical little tools, each solving one specific problem. No bundle bloat, no impenetrable manuals, and most just work out of the box.",
+    "15 件实用小工具，每件解决一个具体问题。不搞全家桶，不写天书，大多打开就能用。": "Fifteen practical little tools, each solving one specific problem. No bundle bloat, no impenetrable manuals, and most just work out of the box.",
     "Suboy 小工具箱 · 实用小工具，专治日常小麻烦": "Suboy Toolbox · Practical Little Tools for Everyday Annoyances",
     "跳到工具列表": "Skip to tools",
     "Suboy 首页": "Suboy home",
@@ -31,7 +31,7 @@
     "关于": "About",
     "选择语言": "Choose language",
     "切换为中文": "Switch to Chinese",
-    "一个人的小工具铺 · 14 件现货": "ONE MAKER'S LITTLE TOOL SHOP · 14 IN STOCK",
+    "一个人的小工具铺 · 15 件现货": "ONE MAKER'S LITTLE TOOL SHOP · 15 IN STOCK",
     "小工具，": "Small tools,",
     "专治": "for the ",
     "小麻烦。": "small stuff.",
@@ -62,7 +62,7 @@
     "浏览器": "Browser",
     "找个顺手的工具…": "Find a handy tool…",
     "搜索工具": "Search tools",
-    "显示全部 14 个工具": "Showing all 14 tools",
+    "显示全部 15 个工具": "Showing all 15 tools",
     "一个窗口，多个工作现场": "One window. Multiple workspaces.",
     "CmdDock 暗色终端界面": "CmdDock terminal in dark mode",
     "精选工具": "Featured",
@@ -167,7 +167,7 @@
     "你好，我是 Suboy": "Hi, I'm Suboy",
     "。": ".",
     "喜欢折腾工具，但不喜欢折腾用户。": "I like tinkering with tools. I don't like making users tinker.",
-    "这 14 件小工具，分别负责让窗口整齐一点、网页顺眼一点、操作少一步、问题好查一点，也提醒你按时休息。它们不接管生活，只把眼前的小麻烦收拾掉。": "These fourteen little tools tidy up windows, make pages easier on the eyes, shave off a step, make problems easier to spot, and remind you to take a break. They don't take over your life—they just clean up the small stuff in front of you.",
+    "这 15 件小工具，分别负责让窗口整齐一点、网页顺眼一点、操作少一步、问题好查一点，也提醒你按时休息。它们不接管生活，只把眼前的小麻烦收拾掉。": "These fifteen little tools tidy up windows, make pages easier on the eyes, shave off a step, make problems easier to spot, and remind you to take a break. They don't take over your life—they just clean up the small stuff in front of you.",
     "去 GitHub 逛逛": "Explore my GitHub",
     "从真实的小麻烦出发": "Built from real, everyday hassles",
     "保持简单，持续打磨。": "Keep it simple. Keep improving.",
@@ -194,7 +194,15 @@
     "历史曲线": "History charts",
     "本机价格提醒": "Local price alerts",
     "下载与平台说明": "Downloads & platforms",
-    "Market Monitor 市场监控源码": "Market Monitor source code"
+    "Market Monitor 市场监控源码": "Market Monitor source code",
+    "左右一放，差异一目了然。": "Two folders side by side. Differences stand out.",
+    "SideCompare 双栏目录对比界面，左右目录按名称对齐并用颜色标出差异，路径与文件为演示数据": "SideCompare dual-pane directory comparison with aligned rows and color-coded differences, using demo paths and files",
+    "双栏目录对比工具": "Dual-pane directory comparison",
+    "左边一个目录，右边一个目录，递归扫描后逐行对齐。相同、左侧独有、右侧独有和内容不同一眼分清；双击文件还能查看行级差异，同大小文件逐字节确认，不靠修改时间猜。": "Put one folder on the left and another on the right. SideCompare scans recursively and aligns rows, so identical, left-only, right-only and changed items stand out at a glance. Double-click a file for a line-level diff; files of the same size are verified byte by byte instead of trusting timestamps.",
+    "双栏目录对比": "Dual-pane compare",
+    "逐字节校验": "Byte-for-byte checks",
+    "行级差异": "Line-level diff",
+    "SideCompare 源码": "SideCompare source code"
   },
   "ui": {
     "featuresTitle": "What it can do",
@@ -205,6 +213,7 @@
     "detailLabel": "Read more about {name}"
   },
   "search": {
+    "side-compare": "SideCompare side compare diff directory folder file compare merge Beyond Compare Windows WPF .NET hex binary byte-by-byte line diff 目录 对比 比较 差异 文件 文件夹 双栏 逐字节 十六进制 代码 同步",
     "luma-switch": "LumaSwitch light dark theme dark mode eye comfort browser extension Chrome Manifest V3 invert smart inversion region compensation media images video Canvas iframe per-site site override keyboard shortcut Alt Shift D system theme sync 网页 明暗 暗色 亮色 深色 夜间 主题 护眼 扩展 浏览器 反色 反转 图片 视频 保色 网站 独立设置 快捷键 系统 同步",
     "codex-chat-history": "Codex Chat History VS Code extension VSIX local sessions rollout JSONL reasoning tool calls full-text search Markdown export resume unarchive 聊天 历史 会话 记录 搜索 导出 归档 恢复 继续对话",
     "cmd-dock": "terminal native tabs split panes command prompt shell search history bookmarks CJK 中文 终端 分屏",
@@ -221,6 +230,16 @@
     "market-monitor": "Market Monitor 市场监控 行情 股票 指数 美股 港股 自选 历史 提醒 跨平台 stock quotes watchlist finance Windows Android VS Code HarmonyOS WeChat"
   },
   "details": {
+    "side-compare": {
+      "features": [
+        "Scan both directory trees recursively, pair items by name and align them row by row. Colors and hatching mark identical, changed, left-only and right-only items, and folders expand level by level.",
+        "Files of the same size are always compared byte by byte, never judged by timestamps. Switch between a throttled automatic mode and full speed; the status bar shows progress, difference counts and read failures.",
+        "Double-click a file present on both sides for a line-level diff. It jumps to the first difference, marks every difference on the scrollbars, highlights changes within lines, ignores whitespace or case, and supports F7 navigation plus Alt + Left/Right to copy a difference block.",
+        "Binary files open in a read-only hex view. Custom comparison types, filter rules and restored items, directory status colors, recent folders, window size and speed mode are all configurable or remembered."
+      ],
+      "requirements": "Windows 10 / 11 x64, built on .NET 10. The win-x64 release archive includes the runtime, so unzip it and run SideCompare.exe without installing .NET separately. You can also pass two folders or two files on the command line. Everything runs locally with no network access, accounts or telemetry; settings are stored in %APPDATA%\\SideCompare\\settings.json. Directory scans are read-only by default; files are written to the other side only after you click a copy arrow in the file comparison window and confirm. Single-file comparison is capped at 256 MB, and symlinks or directory junctions are not followed recursively. The app interface is currently in Simplified Chinese.",
+      "caption": "Actual screenshot from the project README, cropped below the file list; rows are aligned by name, and all paths and files are demo data."
+    },
     "luma-switch": {
       "features": [
         "Four modes: Auto, Light, Dark and Off. Auto follows the system theme, and Alt + Shift + D quickly switches the current site.",

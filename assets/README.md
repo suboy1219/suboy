@@ -4,6 +4,7 @@
 
 | 本站图片 | 原项目文件 | 说明 |
 | --- | --- | --- |
+| `side-compare.webp` | `side-compare/docs/images/directory-diff.png` | 实际运行截图，裁去文件列表下方空白；路径与文件为演示数据 |
 | `luma-switch.webp` | `lumaswitch/docs/images/demo-light.png`、`demo-dark.png` | 将项目虚构演示页的亮色与暗色截图并排合成，不含真实账号、网址、支付或浏览数据 |
 | `cmd-dock.webp` | `cmd-dock/docs/images/hero-dark.png` | 独立演示环境截图 |
 | `droid-studio-lite.webp` | `droid-studio-lite/docs/screenshots/overview.png` | 应用内演示模式截图，设备与日志中的敏感信息已替换或隐藏 |
