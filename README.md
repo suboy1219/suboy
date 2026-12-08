@@ -1,6 +1,6 @@
 # Suboy · 独立工具箱
 
-为最近开发的 15 个工具制作的中英文个人作品集。原生 HTML、CSS 和 JavaScript，无需安装依赖或配置后端，可直接部署到 GitHub Pages。
+为最近开发的 16 个工具制作的中英文个人作品集。原生 HTML、CSS 和 JavaScript，无需安装依赖或配置后端，可直接部署到 GitHub Pages。
 
 在线访问：[Suboy 工具箱](https://suboy1219.github.io/suboy/)。
 
@@ -26,6 +26,7 @@ python scripts/build_locales.py
 
 | 工具 | 用途 | 平台 |
 | --- | --- | --- |
+| [MouseBridge](https://github.com/suboy1219/MouseBridge) | 局域网键鼠共享、四向边缘切换与文件复制粘贴（预览版） | Windows 主机 / Windows、macOS 客户端 |
 | [SideCompare](https://github.com/suboy1219/side-compare) | 双栏目录对比，逐字节确认内容差异，支持行级与二进制对比 | Windows |
 | [Market Monitor 市场监控](https://github.com/suboy1219/market-monitor) | 市场指标、美港股自选、历史与本机价格提醒（按平台提供） | Android / Windows / VS Code；另有源码预览 |
 | [LumaSwitch](https://github.com/suboy1219/lumaswitch) | 一键切换网页明暗，保留深色区域与媒体原色 | Chrome 扩展 |
@@ -80,7 +81,7 @@ python -m http.server 8000 --bind 127.0.0.1
 
 ## 提交到 Google 搜索
 
-主页已有描述性标题、页面描述和规范网址（canonical）；15 个工具的介绍直接写在 HTML 中，关闭 JavaScript 也能读取。`sitemap.xml` 包含中英文首页。页面内的 `#tools` 等锚点、详情弹窗以及外部项目仓库不是独立的本站网页，不重复写入站点地图。
+主页已有描述性标题、页面描述和规范网址（canonical）；16 个工具的介绍直接写在 HTML 中，关闭 JavaScript 也能读取。`sitemap.xml` 包含中英文首页。页面内的 `#tools` 等锚点、详情弹窗以及外部项目仓库不是独立的本站网页，不重复写入站点地图。
 
 1. 登录 [Google Search Console](https://search.google.com/search-console/welcome)，选择 **网址前缀**，输入 `https://suboy1219.github.io/suboy/`。
 2. 在验证方式中选择 **HTML 标记**，将 Google 提供的完整 `<meta name="google-site-verification" ...>` 放进 `index.html` 的 `<head>` 中。提交、推送并等待部署后，再返回 Search Console 点击 **验证**。成功后保留该标记，不要删除。
@@ -95,7 +96,7 @@ python -m http.server 8000 --bind 127.0.0.1
 
 ## 修改内容
 
-- `index.html`：主页、15 个工具的介绍、标签、平台、图片和获取链接。
+- `index.html`：主页、16 个工具的介绍、标签、平台、图片和获取链接。
 - `styles.css`：配色、布局和响应式样式。
 - `app.js`：分类与搜索、详情文案和弹窗交互。
 - `locales/en.json`：英文文案、详情与两种语言通用的搜索关键词。
@@ -113,3 +114,5 @@ Codex 聊天记录的入口指向项目 README，提供 VSIX 安装与构建说�
 Market Monitor 的获取入口指向按平台列出版本的项目 README：Android、Windows 和 VS Code 提供可安装客户端；HarmonyOS NEXT、微信小程序和浏览器为源码预览。网站展示的指数与个股截图使用项目明确标注的演示数据。
 
 SideCompare 的获取入口指向最新正式发布版，win-x64 压缩包内含 .NET 运行时，解压后运行 `SideCompare.exe` 即可。网站展示图来自项目 README，已裁去文件列表下方的空白，路径与文件均为演示数据。
+
+MouseBridge 的获取入口指向 README，说明 Windows 预览版下载、macOS 本机构建和首次配对方式。目前仅 Windows 可作主机，macOS 仅作客户端；不支持文本 / 图片剪贴板同步。展示图为项目提供的概念示意，非实机截图。

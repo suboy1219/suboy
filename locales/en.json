@@ -19,9 +19,9 @@
     "USDT / USDC · X Layer 收款地址": "USDT / USDC · X Layer address",
     "查看 USDC 收款码原图": "View the full-size USDC payment code",
     "USDC 赞助收款码，仅限 X Layer 网络": "USDC donation code, X Layer network only",
-    "Suboy 的小工具箱：CmdDock、Droid Studio Lite、Codex 聊天记录、Codex 托盘用量、DeskNote、DevClean、EyeGuard 护眼卫士、LagLens、LumaSwitch、ProjectDock、QuickDock、SelectTrans 划词译、SideCompare 目录对比、Market Monitor 市场监控和屏幕直尺。15 件实用小工具，专治日常小麻烦，大多打开就能用。": "Suboy's little toolbox: CmdDock, Droid Studio Lite, Codex Chat History, Codex Tray Usage, DeskNote, DevClean, EyeGuard, LagLens, LumaSwitch, ProjectDock, QuickDock, SelectTrans, SideCompare, Market Monitor and Screen Ruler. Fifteen practical little tools for everyday annoyances—most just work out of the box.",
+    "Suboy 的小工具箱：CmdDock、Droid Studio Lite、Codex 聊天记录、Codex 托盘用量、DeskNote、DevClean、EyeGuard 护眼卫士、LagLens、LumaSwitch、ProjectDock、QuickDock、SelectTrans 划词译、SideCompare 目录对比、Market Monitor 市场监控、MouseBridge 键鼠共享和屏幕直尺。16 件实用小工具，专治日常小麻烦，大多打开就能用。": "Suboy's little toolbox: CmdDock, Droid Studio Lite, Codex Chat History, Codex Tray Usage, DeskNote, DevClean, EyeGuard, LagLens, LumaSwitch, ProjectDock, QuickDock, SelectTrans, SideCompare, Market Monitor, MouseBridge and Screen Ruler. Sixteen practical little tools for everyday annoyances—most just work out of the box.",
     "Suboy · 小工具，专治小麻烦": "Suboy · Small tools for small stuff",
-    "15 件实用小工具，每件解决一个具体问题。不搞全家桶，不写天书，大多打开就能用。": "Fifteen practical little tools, each solving one specific problem. No bundle bloat, no impenetrable manuals, and most just work out of the box.",
+    "16 件实用小工具，每件解决一个具体问题。不搞全家桶，不写天书，大多打开就能用。": "Sixteen practical little tools, each solving one specific problem. No bundle bloat, no impenetrable manuals, and most just work out of the box.",
     "Suboy 小工具箱 · 实用小工具，专治日常小麻烦": "Suboy Toolbox · Practical Little Tools for Everyday Annoyances",
     "跳到工具列表": "Skip to tools",
     "Suboy 首页": "Suboy home",
@@ -31,7 +31,7 @@
     "关于": "About",
     "选择语言": "Choose language",
     "切换为中文": "Switch to Chinese",
-    "一个人的小工具铺 · 15 件现货": "ONE MAKER'S LITTLE TOOL SHOP · 15 IN STOCK",
+    "一个人的小工具铺 · 16 件现货": "ONE MAKER'S LITTLE TOOL SHOP · 16 IN STOCK",
     "小工具，": "Small tools,",
     "专治": "for the ",
     "小麻烦。": "small stuff.",
@@ -62,7 +62,7 @@
     "浏览器": "Browser",
     "找个顺手的工具…": "Find a handy tool…",
     "搜索工具": "Search tools",
-    "显示全部 15 个工具": "Showing all 15 tools",
+    "显示全部 16 个工具": "Showing all 16 tools",
     "一个窗口，多个工作现场": "One window. Multiple workspaces.",
     "CmdDock 暗色终端界面": "CmdDock terminal in dark mode",
     "精选工具": "Featured",
@@ -167,7 +167,7 @@
     "你好，我是 Suboy": "Hi, I'm Suboy",
     "。": ".",
     "喜欢折腾工具，但不喜欢折腾用户。": "I like tinkering with tools. I don't like making users tinker.",
-    "这 15 件小工具，分别负责让窗口整齐一点、网页顺眼一点、操作少一步、问题好查一点，也提醒你按时休息。它们不接管生活，只把眼前的小麻烦收拾掉。": "These fifteen little tools tidy up windows, make pages easier on the eyes, shave off a step, make problems easier to spot, and remind you to take a break. They don't take over your life—they just clean up the small stuff in front of you.",
+    "这 16 件小工具，分别负责让窗口整齐一点、网页顺眼一点、操作少一步、问题好查一点，也提醒你按时休息。它们不接管生活，只把眼前的小麻烦收拾掉。": "These sixteen little tools tidy up windows, make pages easier on the eyes, shave off a step, make problems easier to spot, and remind you to take a break. They don't take over your life—they just clean up the small stuff in front of you.",
     "去 GitHub 逛逛": "Explore my GitHub",
     "从真实的小麻烦出发": "Built from real, everyday hassles",
     "保持简单，持续打磨。": "Keep it simple. Keep improving.",
@@ -202,7 +202,15 @@
     "双栏目录对比": "Dual-pane compare",
     "逐字节校验": "Byte-for-byte checks",
     "行级差异": "Line-level diff",
-    "SideCompare 源码": "SideCompare source code"
+    "SideCompare 源码": "SideCompare source code",
+    "一套键鼠，两台电脑。": "One keyboard and mouse. Two computers.",
+    "MouseBridge 概念界面示意：一套键鼠连接 Windows 主机与 macOS 客户端，非实机截图": "MouseBridge concept illustration connecting a Windows host and macOS client with one keyboard and mouse, not an app screenshot",
+    "跨电脑键鼠共享 · 预览版": "Share a keyboard and mouse · Preview",
+    "把鼠标移到屏幕边缘，键盘跟着切到另一台电脑；文件和文件夹也能跨机复制粘贴。通过局域网连接 Windows 主机与 Windows 或 macOS 客户端，首次使用需配对，当前为预览版。": "Move your mouse to the screen edge and your keyboard follows to the other computer. Copy and paste files and folders between them. Connect a Windows host to a Windows or macOS client over your LAN; initial pairing is required. Currently a preview.",
+    "四向边缘切换": "Switch at any screen edge",
+    "文件复制粘贴": "File copy and paste",
+    "TLS 配对": "TLS pairing",
+    "MouseBridge 源码": "MouseBridge source code"
   },
   "ui": {
     "featuresTitle": "What it can do",
@@ -227,7 +235,8 @@
     "dev-clean": "DevClean C drive cleanup cache disk space developer npm gradle docker 清理 缓存 C盘",
     "eye-guard": "EyeGuard eye care break rest reminder screen time blue light filter gamma 20-20-20 tray 护眼 卫士 休息 提醒 蓝光 远眺 用眼",
     "screen-ruler": "Screen Ruler Android phone mobile measure millimeter inch calibration offline 直尺 测量 毫米",
-    "market-monitor": "Market Monitor 市场监控 行情 股票 指数 美股 港股 自选 历史 提醒 跨平台 stock quotes watchlist finance Windows Android VS Code HarmonyOS WeChat"
+    "market-monitor": "Market Monitor 市场监控 行情 股票 指数 美股 港股 自选 历史 提醒 跨平台 stock quotes watchlist finance Windows Android VS Code HarmonyOS WeChat",
+    "mouse-bridge": "MouseBridge mouse bridge software KVM keyboard mouse sharing Windows macOS Mac LAN TLS pairing file clipboard copy paste preview 键鼠 共享 跨屏 边缘 切换 局域网 文件 文件夹 剪贴板 复制 粘贴 配对 预览"
   },
   "details": {
     "side-compare": {
@@ -368,6 +377,16 @@
       ],
       "requirements": "Signed ARM64 APK for Android 7.0+; unsigned portable x64 EXE for Windows; Marketplace extension hkle.market-monitor-vscode for desktop VS Code 1.95+. The download guide lists releases by platform. HarmonyOS NEXT, WeChat Mini Program and browser editions are source previews requiring development tools and local configuration; there is no public online quote site. Features vary by platform and settings do not sync across devices. App interfaces are currently mainly Chinese. Public quotes depend on networks, upstream providers and trading hours; quotes and alerts are for information only.",
       "caption": "Actual browser-demo views from the project's video assets, showing indices and stocks side by side. Values are explicitly simulated, not live quotes."
+    },
+    "mouse-bridge": {
+      "features": [
+        "Use one keyboard and mouse to control another computer over your LAN. Move through a chosen left, right, top or bottom edge; the keyboard follows. Return through the adjacent edge or press Ctrl + Alt + Space.",
+        "Copy files or folders on one computer and paste with Ctrl + V / Cmd + V on the other. Transfers use the existing TLS connection in chunks, with progress logs, cancellation and duplicate-name handling.",
+        "Pair once with a one-time code; later connections verify devices using mutual TLS certificates and certificate pinning. Choose and save the exit edge in the Windows tray.",
+        "The Windows tray and macOS menu bar provide optional launch at login, the GitHub project, instructions and update checks. Launch at login is off by default."
+      ],
+      "requirements": "Currently a v0.3.5 preview: Windows hosts only, with Windows or macOS clients; macOS hosting is not implemented. Releases include a self-contained Windows x64 EXE with no separate .NET requirement. No macOS .app is attached to this release: build on a Mac with the .NET 10 SDK and Xcode Command Line Tools, then grant Accessibility permission. The app is not Developer ID signed or notarized. Follow the README to pair on the same trusted LAN; do not expose the port to the internet. Text/image clipboard sync, discovery, automatic updates and multi-client scheduling are not provided. Cross-platform input and display wake still need hardware validation. File copy/paste is not cross-screen drag and drop.",
+      "caption": "Concept illustration from the project README, not an app screenshot. No real desktops, accounts, IP addresses or file data."
     }
   }
 }

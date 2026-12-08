@@ -42,6 +42,16 @@
 
   // Content is based on the projects' README files. Image sources are noted in each detail.
   const details = english ? translations.details : {
+    "mouse-bridge": {
+      "features": [
+        "一套键鼠通过局域网控制另一台电脑；鼠标从指定的左、右、上、下边缘切出，键盘自动跟随，滑回相邻边缘或按 Ctrl + Alt + Space 返回。",
+        "在一台电脑复制文件或文件夹，到另一台用 Ctrl + V / Cmd + V 粘贴；文件通过已有 TLS 连接分块传输，支持进度日志、取消和重名处理。",
+        "首次使用一次性配对码，后续通过 TLS 双向证书与证书固定验证设备；Windows 托盘可修改并保存切出方向。",
+        "Windows 托盘和 macOS 菜单栏提供开机启动开关、GitHub 项目主页、使用说明与检测更新；开机启动默认关闭。"
+      ],
+      "requirements": "当前为 v0.3.5 预览版，仅支持 Windows 作主机，Windows / macOS 作客户端；macOS 主机尚未实现。Releases 提供 Windows x64 自包含 EXE，无需另装 .NET；本次未附 macOS .app，需在 Mac 上使用 .NET 10 SDK 与 Xcode Command Line Tools 构建，并授予辅助功能权限，应用尚未签名公证。首次使用按 README 在同一可信局域网配对，不要将端口暴露到公网。尚不支持文本 / 图片剪贴板同步、自动发现、自动更新或多客户端调度；跨平台输入与唤醒仍需真机验证，文件复制粘贴不等于跨屏拖放。",
+      "caption": "项目 README 提供的概念界面示意，非实机截图；不含真实桌面、账号、IP 地址或文件数据。"
+    },
     "side-compare": {
       "features": [
         "左右目录递归扫描，按名称配对并逐行对齐；相同、内容不同、仅左侧存在、仅右侧存在用不同颜色与斜线标出，文件夹可逐级展开。",

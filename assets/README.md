@@ -22,3 +22,5 @@
 原项目均位于 <https://github.com/suboy1219>。`favicon.svg` 为本网站的四格图标。
 
 `market-monitor.webp`：来自 `market-monitor/video/work/indices.png` 与 `stocks.png`，由项目 `scripts/video/capture.cjs` 在隔离的本地浏览器演示模式生成。左右并排展示指数与美港股自选，原图保留演示数据标识；不代表实时行情。
+
+`mouse-bridge.webp`：来自 `MouseBridge/docs/assets/hero.png`（2026-12-08 获取），等比例缩小为 1200 × 675 并压缩为 WebP。项目明确标注为概念界面示意，非实机截图，不含真实桌面、账号、IP 地址或文件数据。

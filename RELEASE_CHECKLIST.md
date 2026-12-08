@@ -2,7 +2,7 @@
 
 **帮助入口 · 检测新版本**
 
-> 适用范围：Suboy 工具箱当前收录的 15 个项目。新增项目必须在“逐项目检查表”中追加一行，并完成同样两项门禁。
+> 适用范围：Suboy 工具箱当前收录的 16 个项目。新增项目必须在“逐项目检查表”中追加一行，并完成同样两项门禁。
 >
 > 基线日期：2026-12-07。下表是对本机各项目源码的静态盘点，只用于确定打包前要检查什么；最终结论必须以打包产物实测为准。
 >
@@ -96,9 +96,11 @@
 | 13 | LumaSwitch | [lumaswitch](https://github.com/suboy1219/lumaswitch) | ❌ 设置页和弹窗未发现 GitHub 项目入口 | ❌ 未发现手动检测；当前未上架商店，解压加载不会自动更新 | 补两项 |
 | 14 | Market Monitor 市场监控 | [market-monitor](https://github.com/suboy1219/market-monitor) | ❌ 未发现统一的帮助/GitHub 入口 | ❌ 未发现统一的检查更新实现 | 按 Android、Windows、VS Code 等实际发布客户端分别补 |
 | 15 | 屏幕直尺 | [screen-ruler](https://github.com/suboy1219/screen-ruler) | ❌ 未发现帮助/关于入口 | ❌ 未发现；Android manifest 当前无 `INTERNET` 权限 | 先确定是否允许联网，再补两项或记录例外 |
+| 16 | MouseBridge | [MouseBridge](https://github.com/suboy1219/MouseBridge) | README 声明 Windows 托盘 / macOS 菜单栏提供 GitHub 与使用说明；待源码及产物复验 | README 声明提供检测更新与 `check-update`；待源码及产物复验 | 新增于 2026-12-08；两端分别复验帮助与更新入口，保持预览版标识 |
 
 ### 当前基线汇总
 
+- **新增待复验：1 个**：MouseBridge（依据 2026-12-08 项目 README，未纳入下述旧源码基线统计）。
 - **两项均有源码线索：11 个**：SideCompare、CmdDock、DevClean、Droid Studio Lite、Codex 聊天记录、Codex 托盘用量、ProjectDock、QuickDock、DeskNote、EyeGuard、LagLens。
 - **已有检查更新、缺帮助入口：1 个**：SelectTrans。
 - **两项均需补：3 个**：LumaSwitch、Market Monitor、屏幕直尺。

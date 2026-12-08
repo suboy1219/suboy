@@ -23,7 +23,8 @@ window.SuboyEnglish = {
     "dev-clean": "DevClean C drive cleanup cache disk space developer npm gradle docker 清理 缓存 C盘",
     "eye-guard": "EyeGuard eye care break rest reminder screen time blue light filter gamma 20-20-20 tray 护眼 卫士 休息 提醒 蓝光 远眺 用眼",
     "screen-ruler": "Screen Ruler Android phone mobile measure millimeter inch calibration offline 直尺 测量 毫米",
-    "market-monitor": "Market Monitor 市场监控 行情 股票 指数 美股 港股 自选 历史 提醒 跨平台 stock quotes watchlist finance Windows Android VS Code HarmonyOS WeChat"
+    "market-monitor": "Market Monitor 市场监控 行情 股票 指数 美股 港股 自选 历史 提醒 跨平台 stock quotes watchlist finance Windows Android VS Code HarmonyOS WeChat",
+    "mouse-bridge": "MouseBridge mouse bridge software KVM keyboard mouse sharing Windows macOS Mac LAN TLS pairing file clipboard copy paste preview 键鼠 共享 跨屏 边缘 切换 局域网 文件 文件夹 剪贴板 复制 粘贴 配对 预览"
   },
   "details": {
     "side-compare": {
@@ -164,6 +165,16 @@ window.SuboyEnglish = {
       ],
       "requirements": "Signed ARM64 APK for Android 7.0+; unsigned portable x64 EXE for Windows; Marketplace extension hkle.market-monitor-vscode for desktop VS Code 1.95+. The download guide lists releases by platform. HarmonyOS NEXT, WeChat Mini Program and browser editions are source previews requiring development tools and local configuration; there is no public online quote site. Features vary by platform and settings do not sync across devices. App interfaces are currently mainly Chinese. Public quotes depend on networks, upstream providers and trading hours; quotes and alerts are for information only.",
       "caption": "Actual browser-demo views from the project's video assets, showing indices and stocks side by side. Values are explicitly simulated, not live quotes."
+    },
+    "mouse-bridge": {
+      "features": [
+        "Use one keyboard and mouse to control another computer over your LAN. Move through a chosen left, right, top or bottom edge; the keyboard follows. Return through the adjacent edge or press Ctrl + Alt + Space.",
+        "Copy files or folders on one computer and paste with Ctrl + V / Cmd + V on the other. Transfers use the existing TLS connection in chunks, with progress logs, cancellation and duplicate-name handling.",
+        "Pair once with a one-time code; later connections verify devices using mutual TLS certificates and certificate pinning. Choose and save the exit edge in the Windows tray.",
+        "The Windows tray and macOS menu bar provide optional launch at login, the GitHub project, instructions and update checks. Launch at login is off by default."
+      ],
+      "requirements": "Currently a v0.3.5 preview: Windows hosts only, with Windows or macOS clients; macOS hosting is not implemented. Releases include a self-contained Windows x64 EXE with no separate .NET requirement. No macOS .app is attached to this release: build on a Mac with the .NET 10 SDK and Xcode Command Line Tools, then grant Accessibility permission. The app is not Developer ID signed or notarized. Follow the README to pair on the same trusted LAN; do not expose the port to the internet. Text/image clipboard sync, discovery, automatic updates and multi-client scheduling are not provided. Cross-platform input and display wake still need hardware validation. File copy/paste is not cross-screen drag and drop.",
+      "caption": "Concept illustration from the project README, not an app screenshot. No real desktops, accounts, IP addresses or file data."
     }
   }
 };
