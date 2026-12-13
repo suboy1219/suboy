@@ -1,5 +1,7 @@
 # 图片来源
 
+`shiguang-browser.webp`：来自 `SiteVault/docs/browser-start.png`，等比例保留 1420 × 900，转换为 WebP。为 Windows Electron 开发版首页截图，不含个人浏览记录或凭据；不是鸿蒙或 WPF 界面截图。
+
 以下 WebP 均从本机相邻工具仓库已有文档图片转换，保持原始纵横比例，仅缩小较大的图片并压缩。没有复制配置、凭证、日志或本机运行数据。
 
 | 本站图片 | 原项目文件 | 说明 |
