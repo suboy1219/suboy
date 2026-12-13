@@ -10,7 +10,7 @@ English: [Suboy Toolbox](https://suboy1219.github.io/suboy/en/).
 
 首页新增拾光浏览器宣传区与顶部锚点入口，中英文同步展示「开发中 · 敬请期待」、Windows／鸿蒙平台、分屏浏览、素材下载和本地资料库介绍。配图为 SiteVault 项目提供的 Windows 开发版首页，正式发布与获取方式将在此公布；预告独立于现有 16 件工具，不计入可获取工具数量，也不提供下载按钮。
 
-`https://s1219.cn/` 由 cpg 服务器 301 跳转到本站，因此页面更新通过推送本仓库 `main` 发布到 GitHub Pages；cpg 的跳转及 `/market/` 行情服务保持原配置。Windows Electron／WPF、鸿蒙和评论采集扩展本次仅核对宣传范围，无客户端功能变更；评论扩展不作为独立浏览器宣传。
+`https://s1219.cn/` 现由 cpg 服务器直接托管本宣传站，不再跳转到 GitHub Pages。推送本仓库 `main` 仍发布 GitHub Pages 镜像；更新 s1219.cn 时，使用 cpg 的 `scripts/nginx/publish-s1219-home.py` 从本项目打包并部署，详见 cpg 的 `scripts/nginx/README.md`。部署会将 canonical、语言链接元数据及 sitemap 基址转换为 s1219.cn，保留 `/market/` 行情服务。Windows Electron／WPF、鸿蒙和评论采集扩展本次仅核对宣传范围，无客户端功能变更；评论扩展不作为独立浏览器宣传。
 
 ## 中英文支持
 
