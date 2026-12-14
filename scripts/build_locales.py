@@ -52,6 +52,8 @@ class EnglishPage(HTMLParser):
                 attrs[key] = translate(attrs[key])
         for key in ("src", "href"):
             if attrs.get(key, "").startswith("./"):
+                if key == "href" and attrs[key].startswith("./tools/"):
+                    continue
                 attrs[key] = "../" + attrs[key][2:]
         if attrs.get("data-language") == "zh":
             attrs.pop("aria-current", None)

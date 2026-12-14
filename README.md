@@ -89,7 +89,7 @@ python -m http.server 8000 --bind 127.0.0.1
 
 ## 提交到 Google 搜索
 
-主页已有描述性标题、页面描述和规范网址（canonical）；16 个工具的介绍直接写在 HTML 中，关闭 JavaScript 也能读取。`sitemap.xml` 包含中英文首页。页面内的 `#tools` 等锚点、详情弹窗以及外部项目仓库不是独立的本站网页，不重复写入站点地图。
+主页已有描述性标题、页面描述和规范网址（canonical）；16 个工具的介绍直接写在 HTML 中，关闭 JavaScript 也能读取。`sitemap.xml` 包含中英文首页及 32 个独立工具介绍页。页面内的 `#tools` 等锚点、详情弹窗以及外部项目仓库不重复写入站点地图。工具卡片标题链接到对应语言的独立页面；更新功能说明时同步维护 `tools/<id>/index.html` 与 `en/tools/<id>/index.html`，新增或移除工具时同步修改 sitemap。
 
 1. 登录 [Google Search Console](https://search.google.com/search-console/welcome)，选择 **网址前缀**，输入 `https://suboy1219.github.io/suboy/`。
 2. 在验证方式中选择 **HTML 标记**，将 Google 提供的完整 `<meta name="google-site-verification" ...>` 放进 `index.html` 的 `<head>` 中。提交、推送并等待部署后，再返回 Search Console 点击 **验证**。成功后保留该标记，不要删除。
