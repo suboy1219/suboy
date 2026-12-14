@@ -1,5 +1,7 @@
 # Suboy · 独立工具箱
 
+**Suboy Toolbox is a bilingual collection of 16 practical desktop utilities and developer tools for Windows, Android, Chrome and VS Code, including terminal tools, file comparison, translation and productivity apps.**
+
 为最近开发的 16 个工具制作的中英文个人作品集。原生 HTML、CSS 和 JavaScript，无需安装依赖或配置后端，可直接部署到 GitHub Pages。
 
 在线访问：[Suboy 工具箱](https://suboy1219.github.io/suboy/)。
