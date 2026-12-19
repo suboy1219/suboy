@@ -1,8 +1,8 @@
 # Suboy · 独立工具箱
 
-**Suboy Toolbox is a bilingual collection of 16 practical desktop utilities and developer tools for Windows, Android, Chrome and VS Code, including terminal tools, file comparison, translation and productivity apps.**
+**Suboy Toolbox is a bilingual collection of 15 practical desktop utilities and developer tools for Windows, Android, Chrome and VS Code, including terminal tools, file comparison, translation and productivity apps.**
 
-为最近开发的 16 个工具制作的中英文个人作品集。原生 HTML、CSS 和 JavaScript，无需安装依赖或配置后端，可直接部署到 GitHub Pages。
+为最近开发的 15 个工具制作的中英文个人作品集。原生 HTML、CSS 和 JavaScript，无需安装依赖或配置后端，可直接部署到 GitHub Pages。
 
 在线访问：[Suboy 工具箱](https://suboy1219.github.io/suboy/)。
 
@@ -10,7 +10,7 @@ English: [Suboy Toolbox](https://suboy1219.github.io/suboy/en/).
 
 ## 拾光浏览器预告
 
-首页新增拾光浏览器宣传区与顶部锚点入口，中英文同步展示「开发中 · 敬请期待」、Windows／鸿蒙平台、分屏浏览、素材下载和本地资料库介绍。配图为 SiteVault 项目提供的 Windows 开发版首页，正式发布与获取方式将在此公布；预告独立于现有 16 件工具，不计入可获取工具数量，也不提供下载按钮。
+首页新增拾光浏览器宣传区与顶部锚点入口，中英文同步展示「开发中 · 敬请期待」、Windows／鸿蒙平台、分屏浏览、素材下载和本地资料库介绍。配图为 SiteVault 项目提供的 Windows 开发版首页，正式发布与获取方式将在此公布；预告独立于现有 15 件工具，不计入可获取工具数量，也不提供下载按钮。
 
 `https://s1219.cn/` 是独立的拾光浏览器宣传站，只介绍浏览器，不展示本工具箱。该站源码与部署由 cpg 项目的 `scripts/nginx/browser-home/` 和 `publish-s1219-home.py` 管理；本项目继续通过推送 `main` 发布 GitHub Pages 工具箱，两站独立维护。Windows Electron／WPF、鸿蒙和评论采集扩展本次仅核对宣传范围，无客户端功能变更；评论扩展不作为独立浏览器宣传。
 
@@ -36,7 +36,6 @@ python scripts/build_locales.py
 | --- | --- | --- |
 | [MouseBridge](https://github.com/suboy1219/MouseBridge) | 局域网键鼠共享、四向边缘切换与文件复制粘贴（预览版） | Windows 主机 / Windows、macOS 客户端 |
 | [SideCompare](https://github.com/suboy1219/side-compare) | 双栏目录对比，逐字节确认内容差异，支持行级与二进制对比 | Windows |
-| [Market Monitor 市场监控](https://github.com/suboy1219/market-monitor) | 市场指标、美港股自选、历史与本机价格提醒（按平台提供） | Android / Windows / VS Code；另有源码预览 |
 | [LumaSwitch](https://github.com/suboy1219/lumaswitch) | 一键切换网页明暗，保留深色区域与媒体原色 | Chrome 扩展 |
 | [SelectTrans 划词译](https://github.com/suboy1219/SelectTrans) | 选中文字后，在光标旁即时翻译 | Windows |
 | [CmdDock](https://github.com/suboy1219/cmd-dock) | 多标签、任意分屏的原生终端 | Windows |
@@ -89,7 +88,7 @@ python -m http.server 8000 --bind 127.0.0.1
 
 ## 提交到 Google 搜索
 
-主页已有描述性标题、页面描述和规范网址（canonical）；16 个工具的介绍直接写在 HTML 中，关闭 JavaScript 也能读取。`sitemap.xml` 包含中英文首页及 32 个独立工具介绍页。页面内的 `#tools` 等锚点、详情弹窗以及外部项目仓库不重复写入站点地图。工具卡片标题链接到对应语言的独立页面；更新功能说明时同步维护 `tools/<id>/index.html` 与 `en/tools/<id>/index.html`，新增或移除工具时同步修改 sitemap。
+主页已有描述性标题、页面描述和规范网址（canonical）；15 个工具的介绍直接写在 HTML 中，关闭 JavaScript 也能读取。`sitemap.xml` 包含中英文首页及 30 个独立工具介绍页。页面内的 `#tools` 等锚点、详情弹窗以及外部项目仓库不重复写入站点地图。工具卡片标题链接到对应语言的独立页面；更新功能说明时同步维护 `tools/<id>/index.html` 与 `en/tools/<id>/index.html`，新增或移除工具时同步修改 sitemap。
 
 1. 登录 [Google Search Console](https://search.google.com/search-console/welcome)，选择 **网址前缀**，输入 `https://suboy1219.github.io/suboy/`。
 2. 在验证方式中选择 **HTML 标记**，将 Google 提供的完整 `<meta name="google-site-verification" ...>` 放进 `index.html` 的 `<head>` 中。提交、推送并等待部署后，再返回 Search Console 点击 **验证**。成功后保留该标记，不要删除。
@@ -104,7 +103,7 @@ python -m http.server 8000 --bind 127.0.0.1
 
 ## 修改内容
 
-- `index.html`：主页、16 个工具的介绍、标签、平台、图片和获取链接。
+- `index.html`：主页、15 个工具的介绍、标签、平台、图片和获取链接。
 - `styles.css`：配色、布局和响应式样式。
 - `app.js`：分类与搜索、详情文案和弹窗交互。
 - `locales/en.json`：英文文案、详情与两种语言通用的搜索关键词。
@@ -118,8 +117,6 @@ python -m http.server 8000 --bind 127.0.0.1
 部分项目的获取入口指向 README，由项目说明提供运行或构建方式；不假定所有项目都有 Release。LumaSwitch 尚未上架 Chrome 应用商店，入口指向项目 README，需要 Chrome 111 及以上，在 `chrome://extensions` 开启开发者模式后加载已解压的扩展程序；扩展界面目前为简体中文。Droid Studio Lite 的入口指向项目说明，目前在 Windows 10 / 11 上验证与打包，使用前需准备可用的 adb，并开启设备 USB 调试、授权本机。SelectTrans 尚未提供现成 Release，入口同样指向 README，需使用 .NET 10 SDK 构建，非自包含版本依赖 .NET 10 Desktop Runtime。屏幕直尺入口指向当前 README 中明确列出的 APK 文件。更新版本后可同步修改入口。
 
 Codex 聊天记录的入口指向项目 README，提供 VSIX 安装与构建说明。扩展读取本机 Codex 会话，支持跨会话搜索、Markdown 导出和继续对话；所有解析在本地完成，主动还原已归档会话时会调用 `codex unarchive` 修改归档状态。本站展示图使用项目内置的虚构会话。
-
-Market Monitor 的获取入口指向按平台列出版本的项目 README：Android、Windows 和 VS Code 提供可安装客户端；HarmonyOS NEXT、微信小程序和浏览器为源码预览。网站展示的指数与个股截图使用项目明确标注的演示数据。
 
 SideCompare 的获取入口指向最新正式发布版，win-x64 压缩包内含 .NET 运行时，解压后运行 `SideCompare.exe` 即可。网站展示图来自项目 README，已裁去文件列表下方的空白，路径与文件均为演示数据。
 
